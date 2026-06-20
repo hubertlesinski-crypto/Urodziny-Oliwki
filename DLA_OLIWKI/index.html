@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wszystkiego najlepszego, Oliwko! 🎂</title>
+  <meta name="description" content="Interaktywna strona urodzinowa dla wyjątkowej Oliwki" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="starsCanvas" aria-hidden="true"></canvas>
+  <div id="nebulaOverlay" class="nebula-overlay" aria-hidden="true"></div>
+  <div id="auroraBg" class="aurora-bg" aria-hidden="true">
+    <div class="aurora-band aurora-band--1"></div>
+    <div class="aurora-band aurora-band--2"></div>
+    <div class="aurora-band aurora-band--3"></div>
+  </div>
+
+  <div id="mouseTrail" class="mouse-trail" aria-hidden="true"></div>
+
+  <div id="floatingOrbs" class="floating-orbs" aria-hidden="true"></div>
+
+  <div id="intro" class="intro" role="status" aria-live="polite">
+    <div class="intro__glow"></div>
+    <h1 class="intro__title">
+      <span class="intro__line intro__line--1">✨ Mam dla Ciebie</span>
+      <span class="intro__line intro__line--2">coś wyjątkowego ✨</span>
+    </h1>
+    <p class="intro__subtitle">
+      <span class="intro__tap-icon">👆</span>
+      Dotknij gdziekolwiek na ekranie...
+    </p>
+    <div class="intro__floating-hearts" aria-hidden="true">
+      <span class="intro__heart" style="--delay:0s;--x:-40%;--dur:6s">💖</span>
+      <span class="intro__heart" style="--delay:1.2s;--x:30%;--dur:7s">💗</span>
+      <span class="intro__heart" style="--delay:2.5s;--x:-20%;--dur:5.5s">💕</span>
+      <span class="intro__heart" style="--delay:3.8s;--x:45%;--dur:6.5s">💖</span>
+      <span class="intro__heart" style="--delay:0.7s;--x:10%;--dur:8s">🌸</span>
+      <span class="intro__heart" style="--delay:4.2s;--x:-35%;--dur:7.5s">✨</span>
+    </div>
+  </div>
+
+  <div id="giftContainer" class="gift-container" role="button" tabindex="0" aria-label="Kliknij aby otworzyć prezent">
+  </div>
+
+  <div id="flashOverlay" class="flash-overlay" aria-hidden="true"></div>
+
+  <div id="particlesContainer" class="particles-container" aria-hidden="true"></div>
+
+  <section id="wishesSection" class="wishes-section" aria-label="Życzenia urodzinowe">
+    <div class="wishes-backdrop"></div>
+    
+    <div class="wishes-card" id="wishesCard">
+      <div class="wishes-card__corner wishes-card__corner--tl"></div>
+      <div class="wishes-card__corner wishes-card__corner--tr"></div>
+      <div class="wishes-card__corner wishes-card__corner--bl"></div>
+      <div class="wishes-card__corner wishes-card__corner--br"></div>
+
+      <div class="wishes-card__sparkle wishes-card__sparkle--1">✦</div>
+      <div class="wishes-card__sparkle wishes-card__sparkle--2">✦</div>
+      <div class="wishes-card__sparkle wishes-card__sparkle--3">✦</div>
+      <div class="wishes-card__sparkle wishes-card__sparkle--4">✦</div>
+      <div class="wishes-card__sparkle wishes-card__sparkle--5">⋆</div>
+      <div class="wishes-card__sparkle wishes-card__sparkle--6">⋆</div>
+
+      <div class="wishes-card__emoji-top">🎂</div>
+
+      <h2 class="wishes-card__header" id="wishesHeader">
+        Wszystkiego Najlepszego, Oliwko!
+      </h2>
+
+      <div class="wishes-card__divider">
+        <span class="wishes-card__divider-flower">🌸</span>
+      </div>
+
+      <div id="wishesTexts" class="wishes-card__texts">
+        <p class="wishes-card__text wishes-card__text--1">
+          Oliwko, najdroższa...<br>
+          Z okazji Twoich urodzin pragnę Ci życzyć, aby każdy Twój dzień był pełen słońca, uśmiechu i małych, radosnych cudów.
+        </p>
+        <p class="wishes-card__text wishes-card__text--2">
+          Jesteś dla mnie kimś absolutnie wyjątkowym — najjaśniejszą iskierką, która potrafi rozświetlić nawet najbardziej pochmurny dzień. Życzę Ci odwagi do sięgania po najskrytsze marzenia i siły, by pokonywać wszelkie przeszkody.
+        </p>
+        <p class="wishes-card__text wishes-card__text--3">
+          Niech otacza Cię bezwarunkowe dobro, a każdy moment życia przynosi powody do dumy i szczęścia. Pamiętaj, że zawsze będę obok, by Cię wspierać we wszystkim, co robisz. Jesteś moim największym skarbem. 💖
+        </p>
+      </div>
+
+      <div class="wishes-card__divider wishes-card__divider--bottom">
+        <span class="wishes-card__divider-flower">🌺</span>
+      </div>
+
+      <p class="wishes-card__signature" id="wishesSignature">Twój Misio 🧸</p>
+
+      <div class="wishes-card__hearts" id="wishesHearts">
+        <span>💕</span><span>💗</span><span>💖</span><span>💗</span><span>💕</span>
+      </div>
+
+      <a href="love.html" id="nextActionBtn" class="next-action-btn">Kliknij mnie 💌🙏</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
